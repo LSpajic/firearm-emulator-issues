@@ -1,0 +1,11 @@
+name: Feature request
+description: An idea for FireArm Emulator.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the feature and how it would help you (e.g. in a lab exercise).
+    validations:
+      required: true

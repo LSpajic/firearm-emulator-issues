@@ -1,0 +1,51 @@
+name: Bug report
+description: Something does not work, or a program behaves differently than in SSPARCSS.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: checkboxes
+    id: kind
+    attributes:
+      label: Kind of problem
+      options:
+        - label: The program's results differ from the original SSPARCSS simulator (registers, memory, LEDs, LCD, timing, ...)
+        - label: The assembler accepts or rejects something differently than SSPARCSS, or gives a different message
+        - label: The debugger, system view, memory view or stack view does not work as expected
+        - label: The extension shows an error or stops responding
+  - type: textarea
+    id: program
+    attributes:
+      label: Program (.a file)
+      description: Paste the program, or the smallest part of it that shows the problem.
+      render: asm
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the program and press F5
+        2. Set a breakpoint on line ...
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: FireArm Emulator version
+      description: Extensions view → FireArm Emulator (e.g. 0.1.1)
+    validations:
+      required: true
+  - type: input
+    id: vscode
+    attributes:
+      label: VS Code version and operating system
+      placeholder: e.g. 1.106, Windows 11
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, the Debug Console output, the expected SSPARCSS result, ...
